@@ -92,7 +92,7 @@ Docker, PostgreSQL and cloud-native deployment tooling.
 
 **Stack:** `Python` `FastAPI` `Docker` `Kubernetes` `PostgreSQL` `Terraform` `Ansible` `GitHub Actions`
 
-👉 [View Repository](https://github.com/PurandharAchariBanthikatla/upstok-trading)
+👉 [View Repository][(https://github.com/PurandharAchariBanthikatla/TRADING-PLATFORM)]
 
 ### 03 — Dior — Luxury E-Commerce Platform
 Responsive luxury fashion e-commerce platform with product catalog, cart, checkout and returns flow.
