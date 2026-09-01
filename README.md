@@ -127,7 +127,7 @@ event-driven services, REST APIs, health monitoring and automated testing.
 </td>
 <td width="50%" valign="top">
 
-### 📚 [Student LMS](https://github.com/PurandharAchariBanthikatla/Student-Lms-Project)
+### 📚 [RR TECHNOSOFT LMS][(https://github.com/PurandharAchariBanthikatla/RR-Technosoft-LMS)]
 Enterprise Learning Management System covering course delivery, assignments/quizzes,
 attendance & live classes, certificates, placements, a coding practice portal,
 finance/fee collection (Razorpay), reports & analytics, and platform administration.
