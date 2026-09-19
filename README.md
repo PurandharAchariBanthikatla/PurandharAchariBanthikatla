@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=F7A41D&center=true&vCenter=true&width=720&lines=DevOps+Engineer+%7C+AWS+%7C+Cloud+Infrastructure;CI%2FCD+Automation+with+Jenkins+%26+GitHub+Actions;Docker+%2B+Kubernetes+%2B+Terraform;Building+production-grade+microservices" alt="Typing SVG" />
-
 # Purandhar Achari Banthikatla
+
+### DevOps Engineer | Azure DevOps | AWS | Docker | Kubernetes | Helm | Terraform | CI/CD
 
 [![AWS Certified](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-orange?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/certification/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PurandharAchariBanthikatla)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/purandhar-achari-banthi-katla-726a73265)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4FD1C5?style=for-the-badge&logo=google-chrome&logoColor=white)](https://purandharacharibanthikatla.github.io)
+[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://purandharacharibanthikatla.github.io/Purandhar_Achari_DevOps_Engineer.pdf)
 
-**AWS Certified Cloud Practitioner** with hands-on DevOps experience automating CI/CD pipelines,
-containerizing services with Docker and Kubernetes/EKS, and provisioning infrastructure as code
-with Terraform across AWS and GCP.
+**DevOps Engineer** with 5 months of hands-on experience in **Azure DevOps, AWS, CI/CD, Docker, Kubernetes, Helm and Infrastructure as Code**.
+Currently a **DevOps Engineer Intern at FastPix Solutions**, managing source-code workflows and CI/CD pipelines with Azure DevOps,
+building Docker-based deployments, and running Kubernetes and Helm deployments in staging environments.
+**AWS Certified Cloud Practitioner.**
 
-📍 Andhra Pradesh, India &nbsp;|&nbsp; 🎓 B.Tech CSE & Business Systems — May 2026 &nbsp;|&nbsp; 💼 Open to opportunities
-
-![Profile Views](https://komarev.com/ghpvc/?username=PurandharAchariBanthikatla&color=orange&style=for-the-badge&label=PROFILE+VIEWS)
+📍 Hyderabad, India &nbsp; | &nbsp; 🎓 B.Tech CSE & Business Systems — May 2026 &nbsp; | &nbsp; 💼 Open to opportunities
 
 </div>
 
@@ -23,86 +23,62 @@ with Terraform across AWS and GCP.
 
 ## 🧠 About Me
 
-I am a **DevOps & Cloud Engineering enthusiast** focused on building secure, scalable,
-automated and production-ready systems — from provisioning infrastructure to shipping
-microservices through fully automated pipelines.
+I am a **DevOps & Cloud Engineering** practitioner focused on building secure, scalable,
+automated and production-ready systems.
 
-- ☁️ Cloud: **AWS, GCP, Azure**
-- 🐳 Containers: **Docker, Kubernetes/EKS, Helm**
-- 🔄 CI/CD: **Jenkins (including Jenkins slave/agent setups), Maven, GitHub Actions, AWS CodePipeline**
+- ☁️ Cloud: **AWS, Azure, GCP**
+- 🐳 Containers: **Docker, Kubernetes, Helm**
+- 🔄 CI/CD: **Azure DevOps, Jenkins, GitHub Actions, AWS CodePipeline**
 - 🏗️ Infrastructure as Code: **Terraform, Ansible, CloudFormation**
-- 🐧 Automation: **Linux, Python, Shell Scripting**
-- 📊 Monitoring: **Prometheus, Grafana, CloudWatch**
-- 🔐 Security: **IAM and least-privilege cloud access**
+- 🐧 Automation: **Linux, Python, Shell Scripting, YAML**
+- 📊 Monitoring: **Prometheus, Grafana, Loki, OpenTelemetry, CloudWatch**
+- 🔐 Security: **IAM, RBAC and least-privilege cloud access**
 
 ---
 
 ## 🛠️ Tech Stack
 
-<details>
-<summary><b>☁️ Cloud & Networking</b></summary>
-<br>
+### ☁️ Cloud & Networking
+`AWS EC2` `S3` `VPC` `IAM` `RDS` `Route 53` `Lambda` `CloudWatch` `ECS` `EKS` `CloudFormation`  
+`GCP Compute Engine` `Cloud Storage` `GCP IAM` `GKE` `Pub/Sub`  
+`Azure VM` `Azure VNet` `Azure Blob Storage` `Microsoft Entra ID` `AKS` `Azure DevOps`
 
-`AWS EC2` `S3` `VPC` `IAM` `RDS` `Route 53` `Lambda` `CloudWatch` `ECS` `EKS`
-`GCP Compute Engine` `Cloud Storage` `GCP IAM` `GKE` `Pub/Sub`
-`Azure VM` `Azure VNet` `Azure Blob Storage` `AKS` `Azure DevOps`
+### 📦 Containers & Orchestration
+`Docker` `Kubernetes` `Helm` `Pods` `Deployments` `Services`
 
-</details>
+### 🔁 CI/CD & DevSecOps
+`Azure DevOps` `Azure Repos` `Azure Pipelines` `Jenkins` `GitHub Actions` `AWS CodePipeline` `Cloud Build` `CI/CD Pipelines` `Git` `GitHub` `Agile / SDLC`
 
-<details>
-<summary><b>📦 Containers & Orchestration</b></summary>
-<br>
+### 🏗️ Infrastructure as Code
+`Terraform (AWS, GCP, Azure)` `Ansible` `AWS CloudFormation`
 
-`Docker` `Kubernetes` `Pods` `Deployments` `Helm` `HPA` `Ingress` `EKS`
+### 💻 Languages & Scripting
+`Python` `Linux` `Linux Administration` `Shell Scripting` `YAML`
 
-</details>
-
-<details>
-<summary><b>🔁 CI/CD & DevSecOps</b></summary>
-<br>
-
-`Jenkins` `Jenkins Slave/Agent Nodes` `Maven` `GitHub Actions` `AWS CodePipeline` `Cloud Build` `Git` `GitHub` `Agile / SDLC`
-
-</details>
-
-<details>
-<summary><b>🏗️ Infrastructure as Code</b></summary>
-<br>
-
-`Terraform` `Ansible` `AWS CloudFormation`
-
-</details>
-
-<details>
-<summary><b>💻 Languages & Scripting</b></summary>
-<br>
-
-`Python` `Java` `TypeScript` `Linux` `Shell Scripting`
-
-</details>
-
-<details>
-<summary><b>📈 Monitoring & Security</b></summary>
-<br>
-
-`Prometheus` `Grafana` `CloudWatch` `AWS IAM Policies` `GCP IAM Policies`
-
-</details>
+### 📈 Monitoring & Security
+`Prometheus` `Grafana` `Loki` `OpenTelemetry` `CloudWatch` `AWS IAM Policies` `GCP IAM Policies` `RBAC`
 
 ---
 
 ## 💼 Professional Experience
 
-### DevOps Engineer Intern — RR Technosoft, Hyderabad
-**Mar 2026 — Aug 2026**
+### DevOps Engineer Intern — FastPix Solutions Pvt. Ltd., Hyderabad
+**September 2026 — Present**
 
-- Implemented CI/CD pipelines using **Jenkins (with Maven builds and Jenkins slave/agent nodes)** and **GitHub Actions**, streamlining application delivery.
-- Containerized application services with **Docker** and supported deployments on **Kubernetes/EKS**.
-- Provisioned AWS infrastructure including **EC2, VPC, IAM, S3, RDS and CloudWatch** using Terraform.
-- Applied IAM policies to support secure cloud deployments.
-- Configured **Prometheus and Grafana** dashboards for application and infrastructure monitoring.
-- Automated operational tasks using **Linux and Python scripting**.
-- Worked in an AWS cloud DevOps environment with Agile ceremonies and code reviews.
+- Managed source code and repository workflows using **Azure DevOps**, including branch management, code integration and development workflows.
+- Designed and maintained **Azure DevOps CI/CD pipelines** to automate build, containerization and deployment workflows across staging environments.
+- Built and managed **Docker** containers and performed **Kubernetes** deployments using **Helm**, supporting application releases and configuration management in staging.
+- Configured **Prometheus and Grafana** for monitoring, alerting and dashboard visualization, tracking application and Kubernetes metrics.
+- Troubleshot and supported Azure DevOps, Docker, Kubernetes, Helm and monitoring-related issues, helping maintain reliable staging deployments.
+
+### AWS DevOps Engineer Intern — RR Technosoft, Hyderabad
+**May 2026 — August 2026**
+
+- Implemented **DevOps** practices for the **Student LMS** project, contributing to source-code management, CI/CD, containerization, deployment, monitoring and troubleshooting.
+- Created and maintained **CI/CD pipelines** using **Jenkins and GitHub Actions**, supporting automated software delivery workflows.
+- Built and managed **Docker** images and containers and worked with **Kubernetes** Pods, Deployments and Services for containerized application deployment.
+- Provisioned and managed cloud infrastructure using **AWS and Terraform**, applying Infrastructure as Code practices.
+- Automated routine DevOps tasks using **Shell and Python** scripting and performed monitoring, troubleshooting and issue resolution for applications and infrastructure.
 
 ### 🎓 B.Tech — Computer Science Engineering & Business Systems
 **Rajeev Gandhi Memorial College of Engineering and Technology, Nandyal — May 2026**
@@ -113,77 +89,49 @@ Coursework and independent projects focused on **DevOps, cloud infrastructure an
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 — UPSTOK — Trading Platform
+Microservices-based trading platform built with Python and FastAPI, with modular services across **5 domains**:
+authentication, wallet/ledger, market data, assets and order processing. Containerized with Docker, orchestrated on Kubernetes,
+released through GitHub Actions CI/CD, and backed by **91 automated tests with a 100% pass rate**.
 
-### 💹 [UPSTOK — Crypto Trading Platform](https://github.com/PurandharAchariBanthikatla/TRADING-PLATFORM)
-Microservices-based stock/crypto trading platform with user authentication,
-wallet/ledger management, market-data simulation, assets, order books,
-event-driven services, REST APIs, health monitoring and automated testing.
+**Stack:** `Python` `FastAPI` `PostgreSQL` `Redis` `Docker` `Kubernetes` `GitHub Actions`
 
-**Stack:** Python · FastAPI · PostgreSQL · Redis · Docker · Kubernetes · Terraform · Ansible · GitHub Actions
+👉 [View Repository](https://github.com/PurandharAchariBanthikatla/TRADING-PLATFORM.git)
 
-</td>
-<td width="50%" valign="top">
+### 02 — RR Technosoft LMS
+Enterprise learning management system on Spring Boot 3.3 (Java 21) and Next.js 15, covering **9 modules**:
+course delivery, assignments, quizzes, attendance, live classes, certificates, placements, finance and administration.
+Deployed on Kubernetes with a **3-stage Jenkins CI/CD workflow** and Prometheus/Grafana monitoring.
 
-### 📚 [RR TECHNOSOFT LMS][(https://github.com/PurandharAchariBanthikatla/RR-Technosoft-LMS)]
-Enterprise Learning Management System covering course delivery, assignments/quizzes,
-attendance & live classes, certificates, placements, a coding practice portal,
-finance/fee collection (Razorpay), reports & analytics, and platform administration.
+**Stack:** `Spring Boot 3.3` `Java 21` `Next.js 15` `PostgreSQL 16` `Redis 7` `Docker` `Kubernetes` `Jenkins` `Prometheus` `Grafana`
 
-**Stack:** Spring Boot 3.3 (Java 21) · Next.js 15 (TypeScript) · PostgreSQL 16 · Redis 7 · Docker · Kubernetes · Jenkins · Prometheus · Grafana
+👉 [View Repository](https://github.com/PurandharAchariBanthikatla/RR-Technosoft-LMS)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 03 — VELORA — Premium Fashion E-Commerce
+Premium fashion e-commerce application deployed with Docker, Kubernetes and Helm, with CI/CD automation, HPA, Ingress,
+monitoring, database backups and production-ready infrastructure for scalable, reliable delivery.
 
-### 👗 [VELORA — Premium Fashion E-Commerce](https://github.com/PurandharAchariBanthikatla/VELORA_PREMIUM_FASHION)
-Premium fashion e-commerce application with containerization, CI/CD automation,
-Kubernetes deployments, HPA, Ingress, networking, monitoring and database backups
-for scalable, production-ready delivery.
+**Stack:** `Docker` `Kubernetes` `Helm` `GitHub Actions` `PostgreSQL` `Redis` `AWS`
 
-**Stack:** Docker · Kubernetes · Helm · GitHub Actions · PostgreSQL · Redis · AWS
+👉 [View Repository](https://github.com/PurandharAchariBanthikatla/VELORA_PREMIUM_FASHION)
 
-</td>
-<td width="50%" valign="top">
+### 04 — FreshCart — Grocery E-Commerce
+Full-stack e-commerce platform for online grocery shopping, with secure authentication, product and category management,
+cart and checkout, order tracking, payments, user profiles, an admin dashboard and a responsive UI.
 
-### 🛒 [FreshCart — Grocery E-Commerce Platform](https://github.com/PurandharAchariBanthikatla/FRESHCART)
-Full-stack online grocery shopping platform with secure authentication,
-product/category management, cart & checkout, order tracking, payments,
-user profiles and an admin dashboard, built with a Maven-based build
-and a Jenkins slave/agent CI/CD pipeline.
+**Stack:** `Full-stack` `REST API` `Authentication` `Payments` `Admin dashboard`
 
-**Stack:** Maven · Jenkins (Slave Nodes) · REST API · PostgreSQL · Responsive UI
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=PurandharAchariBanthikatla&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PurandharAchariBanthikatla&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PurandharAchariBanthikatla&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PurandharAchariBanthikatla&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%"/>
-
-</div>
+👉 [View Repository](https://github.com/PurandharAchariBanthikatla/FRESHCART)
 
 ---
 
 ## 🏆 Certifications
 
-| Certification | Issued | Valid Through |
-|---|---|---|
-| **AWS Certified Cloud Practitioner** | March 26, 2025 | March 26, 2028 |
-| **PCEP — Certified Entry-Level Python Programmer** | December 2025 | — |
+**AWS Certified Cloud Practitioner**  
+Issued: **March 26, 2025** · Valid through: **March 26, 2028**
+
+**PCEP — Certified Entry-Level Python Programmer**  
+Issued: **December 2025**
 
 ---
 
