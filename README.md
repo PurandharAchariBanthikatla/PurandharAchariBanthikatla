@@ -63,7 +63,7 @@ automated and production-ready systems.
 ## 💼 Professional Experience
 
 ### DevOps Engineer Intern — FastPix Solutions Pvt. Ltd., Hyderabad
-**September 2026 — Present**
+**September 2026 — October 2026**
 
 - Managed source code and repository workflows using **Azure DevOps**, including branch management, code integration and development workflows.
 - Designed and maintained **Azure DevOps CI/CD pipelines** to automate build, containerization and deployment workflows across staging environments.
